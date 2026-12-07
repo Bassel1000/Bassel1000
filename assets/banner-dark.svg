@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="Bassel Elbahnasy — Neo-Pharaonic Cyber-Cartouche">
+  <defs>
+    <linearGradient id="bgDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07080c"/>
+      <stop offset="50%" stop-color="#0d1017"/>
+      <stop offset="100%" stop-color="#090b10"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9e7624"/>
+      <stop offset="30%" stop-color="#e5be62"/>
+      <stop offset="50%" stop-color="#f7df9c"/>
+      <stop offset="70%" stop-color="#d4a843"/>
+      <stop offset="100%" stop-color="#8c671d"/>
+    </linearGradient>
+    <linearGradient id="goldFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d4a843" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#d4a843" stop-opacity="0.02"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d4a843" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#d4a843" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#07080c" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .title { font-family: Georgia, 'Times New Roman', serif; font-weight: 700; letter-spacing: 7px; fill: url(#goldGrad); }
+      .sub { font-family: ui-monospace, 'Cascadia Code', 'Fira Code', monospace; letter-spacing: 3.5px; fill: #e7e5e4; opacity: 0.88; }
+      .meta { font-family: ui-monospace, 'Cascadia Code', monospace; letter-spacing: 2.5px; fill: #d4a843; opacity: 0.72; }
+      .glyph { font-family: 'Segoe UI Historic', 'Noto Sans Egyptian Hieroglyphs', serif; fill: #d4a843; opacity: 0.35; }
+      .pulse { animation: pulseGlow 3.2s ease-in-out infinite; }
+      .pulseDelay { animation: pulseGlow 3.2s ease-in-out 1.6s infinite; }
+      .trace { stroke-dasharray: 8 180; animation: flow 5s linear infinite; }
+      .traceRev { stroke-dasharray: 8 180; animation: flowRev 5s linear infinite; }
+      @keyframes pulseGlow {
+        0%, 100% { opacity: 0.35; }
+        50% { opacity: 1; }
+      }
+      @keyframes flow {
+        0% { stroke-dashoffset: 188; }
+        100% { stroke-dashoffset: 0; }
+      }
+      @keyframes flowRev {
+        0% { stroke-dashoffset: 0; }
+        100% { stroke-dashoffset: 188; }
+      }
+    </style>
+  </defs>
+
+  <!-- Base Obsidian Canvas -->
+  <rect width="900" height="260" rx="16" fill="url(#bgDark)" stroke="#3a2f1d" stroke-width="1.5"/>
+
+  <!-- Subtle Horizon Pyramid Geometry -->
+  <polygon points="450,22 595,258 305,258" fill="url(#goldFade)" opacity="0.25"/>
+  <polygon points="210,125 320,258 100,258" fill="url(#goldFade)" opacity="0.14"/>
+  <polygon points="690,125 800,258 580,258" fill="url(#goldFade)" opacity="0.14"/>
+  <circle cx="450" cy="130" r="155" fill="url(#sunGlow)"/>
+
+  <!-- Subtle Grid Lines -->
+  <g stroke="#d4a843" stroke-opacity="0.06" stroke-width="1">
+    <line x1="0" y1="65" x2="900" y2="65"/>
+    <line x1="0" y1="195" x2="900" y2="195"/>
+    <line x1="150" y1="0" x2="150" y2="260"/>
+    <line x1="750" y1="0" x2="750" y2="260"/>
+  </g>
+
+  <!-- Left Circuit Wing -->
+  <g fill="none" stroke="#d4a843" stroke-width="1.2" stroke-opacity="0.35">
+    <path d="M 38 130 L 118 130 L 142 106 L 195 106"/>
+    <path d="M 62 96 L 112 96 L 130 78 L 198 78"/>
+    <path d="M 62 164 L 112 164 L 130 182 L 198 182"/>
+  </g>
+  <g fill="none" stroke="#f7df9c" stroke-width="1.8" stroke-linecap="round">
+    <path class="trace" d="M 38 130 L 118 130 L 142 106 L 195 106"/>
+    <path class="traceRev" d="M 62 164 L 112 164 L 130 182 L 198 182"/>
+  </g>
+  <circle class="pulse" cx="38" cy="130" r="3.5" fill="#f7df9c"/>
+  <circle class="pulseDelay" cx="62" cy="96" r="2.8" fill="#d4a843"/>
+  <circle class="pulse" cx="62" cy="164" r="2.8" fill="#d4a843"/>
+
+  <!-- Right Circuit Wing -->
+  <g fill="none" stroke="#d4a843" stroke-width="1.2" stroke-opacity="0.35">
+    <path d="M 862 130 L 782 130 L 758 106 L 705 106"/>
+    <path d="M 838 96 L 788 96 L 770 78 L 702 78"/>
+    <path d="M 838 164 L 788 164 L 770 182 L 702 182"/>
+  </g>
+  <g fill="none" stroke="#f7df9c" stroke-width="1.8" stroke-linecap="round">
+    <path class="trace" d="M 862 130 L 782 130 L 758 106 L 705 106"/>
+    <path class="traceRev" d="M 838 164 L 788 164 L 770 182 L 702 182"/>
+  </g>
+  <circle class="pulseDelay" cx="862" cy="130" r="3.5" fill="#f7df9c"/>
+  <circle class="pulse" cx="838" cy="96" r="2.8" fill="#d4a843"/>
+  <circle class="pulseDelay" cx="838" cy="164" r="2.8" fill="#d4a843"/>
+
+  <!-- Central Cyber-Cartouche Frame -->
+  <rect x="195" y="42" width="510" height="176" rx="88" fill="#090b10" fill-opacity="0.88" stroke="url(#goldGrad)" stroke-width="2"/>
+  <rect x="204" y="51" width="492" height="158" rx="79" fill="none" stroke="#d4a843" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="4 4"/>
+  <!-- Cartouche Knot Bar (Right Seal) -->
+  <line x1="712" y1="88" x2="712" y2="172" stroke="url(#goldGrad)" stroke-width="3" stroke-linecap="round"/>
+  <line x1="188" y1="88" x2="188" y2="172" stroke="url(#goldGrad)" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Top & Bottom Micro-Decorations inside Cartouche -->
+  <polygon points="450,58 456,66 450,74 444,66" fill="#d4a843" opacity="0.85"/>
+  <line x1="365" y1="66" x2="436" y2="66" stroke="#d4a843" stroke-opacity="0.35" stroke-width="1"/>
+  <line x1="464" y1="66" x2="535" y2="66" stroke="#d4a843" stroke-opacity="0.35" stroke-width="1"/>
+
+  <!-- Main Typography -->
+  <text x="450" y="118" text-anchor="middle" font-size="31" class="title">BASSEL ELBAHNASY</text>
+  <text x="450" y="150" text-anchor="middle" font-size="12.5" class="sub">SILICON  ·  INTELLIGENCE  ·  CLOUD</text>
+  <text x="450" y="182" text-anchor="middle" font-size="10.5" class="meta">COMPUTER ENGINEER  //  BASSEL-1000  //  EGYPT</text>
+
+  <!-- Corner Brackets -->
+  <g stroke="#d4a843" stroke-opacity="0.55" stroke-width="1.5" fill="none">
+    <path d="M 16 32 L 16 16 L 32 16"/>
+    <path d="M 868 16 L 884 16 L 884 32"/>
+    <path d="M 16 228 L 16 244 L 32 244"/>
+    <path d="M 868 244 L 884 244 L 884 228"/>
+  </g>
+</svg>

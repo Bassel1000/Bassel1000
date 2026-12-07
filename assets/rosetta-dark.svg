@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 235" width="900" height="235" role="img" aria-label="The Rosetta Stone — Three Engineering Registers">
+  <defs>
+    <linearGradient id="steleBgDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0d1017"/>
+      <stop offset="100%" stop-color="#07080c"/>
+    </linearGradient>
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8c671d" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#e5be62" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#8c671d" stop-opacity="0.2"/>
+    </linearGradient>
+    <style>
+      .kicker { font-family: ui-monospace, 'Cascadia Code', monospace; font-size: 10px; letter-spacing: 3px; fill: #d4a843; }
+      .heading { font-family: Georgia, 'Times New Roman', serif; font-size: 15px; font-weight: 700; letter-spacing: 2px; fill: #f3efe6; }
+      .stack { font-family: ui-monospace, 'Cascadia Code', monospace; font-size: 10.5px; fill: #e5be62; opacity: 0.9; }
+      .item { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 11.5px; fill: #cbd5e1; }
+      .sub { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 10.5px; fill: #94a3b8; }
+      .headerTitle { font-family: Georgia, 'Times New Roman', serif; font-size: 11px; letter-spacing: 5px; fill: #d4a843; }
+    </style>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect width="900" height="235" rx="14" fill="#07080c" stroke="#3a2f1d" stroke-width="1.2"/>
+
+  <!-- Top Header Strip -->
+  <text x="450" y="28" text-anchor="middle" class="headerTitle">THE ROSETTA STONE  ·  THREE DECODED DOMAINS</text>
+  <line x1="60" y1="40" x2="840" y2="40" stroke="url(#goldLine)" stroke-width="1"/>
+
+  <!-- Pillar I: Silicon & Edge -->
+  <g transform="translate(24, 54)">
+    <rect width="272" height="160" rx="10" fill="url(#steleBgDark)" stroke="#3a2f1d" stroke-width="1.2"/>
+    <path d="M 16 0 L 256 0" stroke="#d4a843" stroke-width="2" stroke-opacity="0.8"/>
+    <text x="20" y="28" class="kicker">REGISTER I</text>
+    <text x="20" y="50" class="heading">SILICON &amp; EDGE</text>
+    <text x="20" y="72" class="stack">Verilog · STM32 · RTOS · ROS 2</text>
+    <line x1="20" y1="84" x2="252" y2="84" stroke="#d4a843" stroke-opacity="0.2" stroke-width="1"/>
+    <text x="20" y="106" class="item">◆ Phoenix Autonomous Robot</text>
+    <text x="32" y="121" class="sub">8th Place · Egypt AI &amp; IoT 2026</text>
+    <text x="20" y="142" class="item">◆ ML-KEM / Kyber NTT FPGA</text>
+  </g>
+
+  <!-- Pillar II: Intelligence -->
+  <g transform="translate(314, 54)">
+    <rect width="272" height="160" rx="10" fill="url(#steleBgDark)" stroke="#d4a843" stroke-opacity="0.55" stroke-width="1.2"/>
+    <path d="M 16 0 L 256 0" stroke="#f7df9c" stroke-width="2"/>
+    <text x="20" y="28" class="kicker">REGISTER II</text>
+    <text x="20" y="50" class="heading">INTELLIGENCE</text>
+    <text x="20" y="72" class="stack">PyTorch · CV · CUDA · Ensembles</text>
+    <line x1="20" y1="84" x2="252" y2="84" stroke="#d4a843" stroke-opacity="0.25" stroke-width="1"/>
+    <text x="20" y="106" class="item">◆ RSNA Knee MRI Detection</text>
+    <text x="32" y="121" class="sub">Kaggle Bronze Medal · 0.958</text>
+    <text x="20" y="142" class="item">◆ AnimalCLEF 2026 · DBSCAN TTA</text>
+  </g>
+
+  <!-- Pillar III: Cloud & Data -->
+  <g transform="translate(604, 54)">
+    <rect width="272" height="160" rx="10" fill="url(#steleBgDark)" stroke="#3a2f1d" stroke-width="1.2"/>
+    <path d="M 16 0 L 256 0" stroke="#d4a843" stroke-width="2" stroke-opacity="0.8"/>
+    <text x="20" y="28" class="kicker">REGISTER III</text>
+    <text x="20" y="50" class="heading">CLOUD &amp; DATA</text>
+    <text x="20" y="72" class="stack">Azure · ADF · Fabric · SQL · BI</text>
+    <line x1="20" y1="84" x2="252" y2="84" stroke="#d4a843" stroke-opacity="0.2" stroke-width="1"/>
+    <text x="20" y="106" class="item">◆ E-Commerce Cloud ETL</text>
+    <text x="32" y="121" class="sub">DEPI Excellence &amp; Team Leader</text>
+    <text x="20" y="142" class="item">◆ Fabric Lakehouses &amp; Power BI</text>
+  </g>
+</svg>
