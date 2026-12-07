@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 225" width="900" height="225" role="img" aria-label="Bassel1000 Neo-Pharaonic Telemetry">
+  <defs>
+    <clipPath id="barClip">
+      <rect x="468" y="82" width="392" height="10" rx="5"/>
+    </clipPath>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b88214" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#8a5d0b" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#b88214" stop-opacity="0.15"/>
+    </linearGradient>
+    <style>
+      .headerTitle { font-family: Georgia, 'Times New Roman', serif; font-size: 11px; letter-spacing: 5px; fill: #b88214; }
+      .panelKicker { font-family: ui-monospace, 'Cascadia Code', monospace; font-size: 10px; letter-spacing: 3px; fill: #b88214; }
+      .metricVal { font-family: Georgia, 'Times New Roman', serif; font-size: 24px; font-weight: 700; fill: #1c1917; }
+      .metricLbl { font-family: ui-monospace, 'Cascadia Code', monospace; font-size: 9.5px; letter-spacing: 1.8px; fill: #57534e; }
+      .langName { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 11.5px; fill: #1c1917; }
+      .langPct { font-family: ui-monospace, 'Cascadia Code', monospace; font-size: 10.5px; fill: #b88214; }
+      .syncMeta { font-family: ui-monospace, 'Cascadia Code', monospace; font-size: 9px; letter-spacing: 1.5px; fill: #57534e; }
+      .pulse { animation: blink 2.6s ease-in-out infinite; }
+      @keyframes blink { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <rect width="900" height="225" rx="14" fill="#f6f1e7" stroke="#d9ccb4" stroke-width="1.2"/>
+
+  <!-- Top Header -->
+  <text x="450" y="27" text-anchor="middle" class="headerTitle">OBELISK TELEMETRY  ·  LIVE GITHUB SIGNAL</text>
+  <line x1="60" y1="39" x2="840" y2="39" stroke="url(#accentLine)" stroke-width="1"/>
+
+  <!-- Left Panel: GitHub Signal Metrics -->
+  <rect x="24" y="52" width="406" height="150" rx="10" fill="#fbf8f1" stroke="#d9ccb4" stroke-width="1.2"/>
+  <path d="M 40 52 L 414 52" stroke="#b88214" stroke-width="2" stroke-opacity="0.8"/>
+  <text x="44" y="75" class="panelKicker">SIGNAL METRICS</text>
+  <circle class="pulse" cx="352" cy="71" r="3.2" fill="#8a5d0b"/>
+  <text x="362" y="75" class="syncMeta">SYNCED</text>
+
+  <!-- 2x2 Metric Grid -->
+  <text x="44" y="114" class="metricVal">25</text>
+  <text x="44" y="130" class="metricLbl">PUBLIC REPOS</text>
+
+  <text x="234" y="114" class="metricVal">8</text>
+  <text x="234" y="130" class="metricLbl">TOTAL STARS</text>
+
+  <line x1="44" y1="143" x2="410" y2="143" stroke="#b88214" stroke-opacity="0.18" stroke-width="1"/>
+
+  <text x="44" y="174" class="metricVal">8</text>
+  <text x="44" y="190" class="metricLbl">FOLLOWERS</text>
+
+  <text x="234" y="174" class="metricVal">2021</text>
+  <text x="234" y="190" class="metricLbl">ACTIVE SINCE</text>
+
+  <!-- Right Panel: Language Spectrum -->
+  <rect x="446" y="52" width="430" height="150" rx="10" fill="#fbf8f1" stroke="#d9ccb4" stroke-width="1.2"/>
+  <path d="M 462 52 L 860 52" stroke="#b88214" stroke-width="2" stroke-opacity="0.8"/>
+  <text x="468" y="74" class="panelKicker">LANGUAGE SPECTRUM</text>
+  <text x="860" y="74" text-anchor="end" class="syncMeta">2026-12-07</text>
+
+  <!-- Combined Spectrum Bar -->
+  <rect x="468" y="82" width="392" height="10" rx="5" fill="#ebe1cf"/>
+  <g clip-path="url(#barClip)">
+    <rect x="468.0" y="82" width="203.8" height="10" fill="#8a5d0b"/><rect x="671.8" y="82" width="70.6" height="10" fill="#b88214"/><rect x="742.4" y="82" width="54.9" height="10" fill="#cc941d"/><rect x="797.3" y="82" width="35.3" height="10" fill="#9e6d0e"/><rect x="832.6" y="82" width="27.4" height="10" fill="#c4a35a"/>
+  </g>
+
+  <!-- Per-Language Rows -->
+    <circle cx="474" cy="112" r="3.5" fill="#8a5d0b"/>
+    <text x="486" y="116" class="langName">Python</text>
+    <rect x="642" y="108" width="165" height="6" rx="3" fill="#ebe1cf"/>
+    <rect x="642" y="108" width="165.0" height="6" rx="3" fill="#8a5d0b"/>
+    <text x="860" y="116" text-anchor="end" class="langPct">52.0%</text>
+    <circle cx="474" cy="133" r="3.5" fill="#b88214"/>
+    <text x="486" y="137" class="langName">C++</text>
+    <rect x="642" y="129" width="165" height="6" rx="3" fill="#ebe1cf"/>
+    <rect x="642" y="129" width="57.1" height="6" rx="3" fill="#b88214"/>
+    <text x="860" y="137" text-anchor="end" class="langPct">18.0%</text>
+    <circle cx="474" cy="154" r="3.5" fill="#cc941d"/>
+    <text x="486" y="158" class="langName">TypeScript</text>
+    <rect x="642" y="150" width="165" height="6" rx="3" fill="#ebe1cf"/>
+    <rect x="642" y="150" width="44.4" height="6" rx="3" fill="#cc941d"/>
+    <text x="860" y="158" text-anchor="end" class="langPct">14.0%</text>
+    <circle cx="474" cy="175" r="3.5" fill="#9e6d0e"/>
+    <text x="486" y="179" class="langName">Verilog</text>
+    <rect x="642" y="171" width="165" height="6" rx="3" fill="#ebe1cf"/>
+    <rect x="642" y="171" width="28.6" height="6" rx="3" fill="#9e6d0e"/>
+    <text x="860" y="179" text-anchor="end" class="langPct">9.0%</text>
+    <circle cx="474" cy="196" r="3.5" fill="#c4a35a"/>
+    <text x="486" y="200" class="langName">SQL</text>
+    <rect x="642" y="192" width="165" height="6" rx="3" fill="#ebe1cf"/>
+    <rect x="642" y="192" width="22.2" height="6" rx="3" fill="#c4a35a"/>
+    <text x="860" y="200" text-anchor="end" class="langPct">7.0%</text>
+</svg>

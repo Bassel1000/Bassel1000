@@ -60,14 +60,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Bassel1000&show_icons=true&bg_color=0d1017&title_color=e5be62&icon_color=d4a843&text_color=e7e5e4&border_color=3a2f1d&border_radius=10" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Bassel1000&show_icons=true&bg_color=fbf8f1&title_color=9e6d0e&icon_color=b88214&text_color=1c1917&border_color=d9ccb4&border_radius=10" />
-  <img height="160" alt="Bassel1000 GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Bassel1000&show_icons=true&bg_color=0d1017&title_color=e5be62&icon_color=d4a843&text_color=e7e5e4&border_color=3a2f1d&border_radius=10" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Bassel1000&layout=compact&bg_color=0d1017&title_color=e5be62&text_color=e7e5e4&border_color=3a2f1d&border_radius=10" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Bassel1000&layout=compact&bg_color=fbf8f1&title_color=9e6d0e&text_color=1c1917&border_color=d9ccb4&border_radius=10" />
-  <img height="160" alt="Bassel1000 Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bassel1000&layout=compact&bg_color=0d1017&title_color=e5be62&text_color=e7e5e4&border_color=3a2f1d&border_radius=10" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg" />
+  <img alt="Bassel1000 Obelisk Telemetry & Language Spectrum" src="./assets/telemetry-dark.svg" width="100%" />
 </picture>
 
 </div>
