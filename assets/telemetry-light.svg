@@ -58,33 +58,33 @@
   <!-- Combined Spectrum Bar -->
   <rect x="468" y="82" width="392" height="10" rx="5" fill="#ebe1cf"/>
   <g clip-path="url(#barClip)">
-    <rect x="468.0" y="82" width="203.8" height="10" fill="#8a5d0b"/><rect x="671.8" y="82" width="70.6" height="10" fill="#b88214"/><rect x="742.4" y="82" width="54.9" height="10" fill="#cc941d"/><rect x="797.3" y="82" width="35.3" height="10" fill="#9e6d0e"/><rect x="832.6" y="82" width="27.4" height="10" fill="#c4a35a"/>
+    <rect x="468.0" y="82" width="254.5" height="10" fill="#8a5d0b"/><rect x="722.5" y="82" width="125.7" height="10" fill="#b88214"/><rect x="848.2" y="82" width="9.5" height="10" fill="#cc941d"/><rect x="857.6" y="82" width="4.0" height="10" fill="#9e6d0e"/><rect x="861.6" y="82" width="4.0" height="10" fill="#c4a35a"/>
   </g>
 
   <!-- Per-Language Rows -->
     <circle cx="474" cy="112" r="3.5" fill="#8a5d0b"/>
-    <text x="486" y="116" class="langName">Python</text>
+    <text x="486" y="116" class="langName">Jupyter Notebook</text>
     <rect x="642" y="108" width="165" height="6" rx="3" fill="#ebe1cf"/>
     <rect x="642" y="108" width="165.0" height="6" rx="3" fill="#8a5d0b"/>
-    <text x="860" y="116" text-anchor="end" class="langPct">52.0%</text>
+    <text x="860" y="116" text-anchor="end" class="langPct">64.6%</text>
     <circle cx="474" cy="133" r="3.5" fill="#b88214"/>
-    <text x="486" y="137" class="langName">C++</text>
+    <text x="486" y="137" class="langName">Python</text>
     <rect x="642" y="129" width="165" height="6" rx="3" fill="#ebe1cf"/>
-    <rect x="642" y="129" width="57.1" height="6" rx="3" fill="#b88214"/>
-    <text x="860" y="137" text-anchor="end" class="langPct">18.0%</text>
+    <rect x="642" y="129" width="81.5" height="6" rx="3" fill="#b88214"/>
+    <text x="860" y="137" text-anchor="end" class="langPct">31.9%</text>
     <circle cx="474" cy="154" r="3.5" fill="#cc941d"/>
     <text x="486" y="158" class="langName">TypeScript</text>
     <rect x="642" y="150" width="165" height="6" rx="3" fill="#ebe1cf"/>
-    <rect x="642" y="150" width="44.4" height="6" rx="3" fill="#cc941d"/>
-    <text x="860" y="158" text-anchor="end" class="langPct">14.0%</text>
+    <rect x="642" y="150" width="6.1" height="6" rx="3" fill="#cc941d"/>
+    <text x="860" y="158" text-anchor="end" class="langPct">2.4%</text>
     <circle cx="474" cy="175" r="3.5" fill="#9e6d0e"/>
-    <text x="486" y="179" class="langName">Verilog</text>
+    <text x="486" y="179" class="langName">HTML</text>
     <rect x="642" y="171" width="165" height="6" rx="3" fill="#ebe1cf"/>
-    <rect x="642" y="171" width="28.6" height="6" rx="3" fill="#9e6d0e"/>
-    <text x="860" y="179" text-anchor="end" class="langPct">9.0%</text>
+    <rect x="642" y="171" width="6.0" height="6" rx="3" fill="#9e6d0e"/>
+    <text x="860" y="179" text-anchor="end" class="langPct">0.4%</text>
     <circle cx="474" cy="196" r="3.5" fill="#c4a35a"/>
-    <text x="486" y="200" class="langName">SQL</text>
+    <text x="486" y="200" class="langName">C++</text>
     <rect x="642" y="192" width="165" height="6" rx="3" fill="#ebe1cf"/>
-    <rect x="642" y="192" width="22.2" height="6" rx="3" fill="#c4a35a"/>
-    <text x="860" y="200" text-anchor="end" class="langPct">7.0%</text>
+    <rect x="642" y="192" width="6.0" height="6" rx="3" fill="#c4a35a"/>
+    <text x="860" y="200" text-anchor="end" class="langPct">0.2%</text>
 </svg>
