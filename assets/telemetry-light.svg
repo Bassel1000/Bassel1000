@@ -53,12 +53,12 @@
   <rect x="446" y="52" width="430" height="150" rx="10" fill="#fbf8f1" stroke="#d9ccb4" stroke-width="1.2"/>
   <path d="M 462 52 L 860 52" stroke="#b88214" stroke-width="2" stroke-opacity="0.8"/>
   <text x="468" y="74" class="panelKicker">LANGUAGE SPECTRUM</text>
-  <text x="860" y="74" text-anchor="end" class="syncMeta">2026-12-07</text>
+  <text x="860" y="74" text-anchor="end" class="syncMeta">2026-12-08</text>
 
   <!-- Combined Spectrum Bar -->
   <rect x="468" y="82" width="392" height="10" rx="5" fill="#ebe1cf"/>
   <g clip-path="url(#barClip)">
-    <rect x="468.0" y="82" width="254.5" height="10" fill="#8a5d0b"/><rect x="722.5" y="82" width="125.7" height="10" fill="#b88214"/><rect x="848.2" y="82" width="9.5" height="10" fill="#cc941d"/><rect x="857.6" y="82" width="4.0" height="10" fill="#9e6d0e"/><rect x="861.6" y="82" width="4.0" height="10" fill="#c4a35a"/>
+    <rect x="468.0" y="82" width="252.8" height="10" fill="#8a5d0b"/><rect x="720.8" y="82" width="125.0" height="10" fill="#b88214"/><rect x="845.8" y="82" width="10.3" height="10" fill="#cc941d"/><rect x="856.1" y="82" width="4.0" height="10" fill="#9e6d0e"/><rect x="860.1" y="82" width="4.0" height="10" fill="#c4a35a"/>
   </g>
 
   <!-- Per-Language Rows -->
@@ -66,25 +66,25 @@
     <text x="486" y="116" class="langName">Jupyter Notebook</text>
     <rect x="642" y="108" width="165" height="6" rx="3" fill="#ebe1cf"/>
     <rect x="642" y="108" width="165.0" height="6" rx="3" fill="#8a5d0b"/>
-    <text x="860" y="116" text-anchor="end" class="langPct">64.6%</text>
+    <text x="860" y="116" text-anchor="end" class="langPct">64.1%</text>
     <circle cx="474" cy="133" r="3.5" fill="#b88214"/>
     <text x="486" y="137" class="langName">Python</text>
     <rect x="642" y="129" width="165" height="6" rx="3" fill="#ebe1cf"/>
-    <rect x="642" y="129" width="81.5" height="6" rx="3" fill="#b88214"/>
-    <text x="860" y="137" text-anchor="end" class="langPct">31.9%</text>
+    <rect x="642" y="129" width="81.6" height="6" rx="3" fill="#b88214"/>
+    <text x="860" y="137" text-anchor="end" class="langPct">31.7%</text>
     <circle cx="474" cy="154" r="3.5" fill="#cc941d"/>
     <text x="486" y="158" class="langName">TypeScript</text>
     <rect x="642" y="150" width="165" height="6" rx="3" fill="#ebe1cf"/>
-    <rect x="642" y="150" width="6.1" height="6" rx="3" fill="#cc941d"/>
-    <text x="860" y="158" text-anchor="end" class="langPct">2.4%</text>
+    <rect x="642" y="150" width="6.7" height="6" rx="3" fill="#cc941d"/>
+    <text x="860" y="158" text-anchor="end" class="langPct">2.6%</text>
     <circle cx="474" cy="175" r="3.5" fill="#9e6d0e"/>
-    <text x="486" y="179" class="langName">HTML</text>
+    <text x="486" y="179" class="langName">Rust</text>
     <rect x="642" y="171" width="165" height="6" rx="3" fill="#ebe1cf"/>
     <rect x="642" y="171" width="6.0" height="6" rx="3" fill="#9e6d0e"/>
-    <text x="860" y="179" text-anchor="end" class="langPct">0.4%</text>
+    <text x="860" y="179" text-anchor="end" class="langPct">0.6%</text>
     <circle cx="474" cy="196" r="3.5" fill="#c4a35a"/>
-    <text x="486" y="200" class="langName">C++</text>
+    <text x="486" y="200" class="langName">HTML</text>
     <rect x="642" y="192" width="165" height="6" rx="3" fill="#ebe1cf"/>
     <rect x="642" y="192" width="6.0" height="6" rx="3" fill="#c4a35a"/>
-    <text x="860" y="200" text-anchor="end" class="langPct">0.2%</text>
+    <text x="860" y="200" text-anchor="end" class="langPct">0.4%</text>
 </svg>
