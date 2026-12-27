@@ -451,9 +451,10 @@ def render_section_header(numeral: str, label: str, dark: bool = True) -> str:
 """
 
 
-def render_footer_dark() -> str:
+def render_footer_dark(caption: str = "CRAFTED IN EGYPT  ·  BASSEL1000.GITHUB.IO") -> str:
     """Animated Neo-Pharaonic motion footer matching the top banner."""
-    return """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 108" width="900" height="108" role="img" aria-label="Pharaonic Horizon Motion Footer — Crafted in Egypt · bassel1000.github.io">
+    cap_esc = escape(caption.upper())
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 108" width="900" height="108" role="img" aria-label="Pharaonic Horizon Motion Footer — {cap_esc}">
   <defs>
     <linearGradient id="horizonDark" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#07080c"/>
@@ -473,28 +474,28 @@ def render_footer_dark() -> str:
       <stop offset="100%" stop-color="#07080c" stop-opacity="0"/>
     </radialGradient>
     <style>
-      .foot { font-family: ui-monospace, 'Cascadia Code', monospace; font-size: 10px; letter-spacing: 3.5px; fill: #d4a843; opacity: 0.88; }
-      .pulse { animation: pulseGlow 3.2s ease-in-out infinite; }
-      .pulseDelay { animation: pulseGlow 3.2s ease-in-out 1.6s infinite; }
-      .sunBreath { animation: sunPulse 4.5s ease-in-out infinite; }
-      .trace { stroke-dasharray: 10 260; animation: flow 4.6s linear infinite; }
-      .traceRev { stroke-dasharray: 10 260; animation: flowRev 4.6s linear infinite; }
-      @keyframes pulseGlow {
-        0%, 100% { opacity: 0.35; }
-        50% { opacity: 1; }
-      }
-      @keyframes sunPulse {
-        0%, 100% { opacity: 0.55; }
-        50% { opacity: 1; }
-      }
-      @keyframes flow {
-        0% { stroke-dashoffset: 270; }
-        100% { stroke-dashoffset: 0; }
-      }
-      @keyframes flowRev {
-        0% { stroke-dashoffset: 0; }
-        100% { stroke-dashoffset: 270; }
-      }
+      .foot {{ font-family: ui-monospace, 'Cascadia Code', monospace; font-size: 10px; letter-spacing: 3.5px; fill: #d4a843; opacity: 0.88; }}
+      .pulse {{ animation: pulseGlow 3.2s ease-in-out infinite; }}
+      .pulseDelay {{ animation: pulseGlow 3.2s ease-in-out 1.6s infinite; }}
+      .sunBreath {{ animation: sunPulse 4.5s ease-in-out infinite; }}
+      .trace {{ stroke-dasharray: 10 260; animation: flow 4.6s linear infinite; }}
+      .traceRev {{ stroke-dasharray: 10 260; animation: flowRev 4.6s linear infinite; }}
+      @keyframes pulseGlow {{
+        0%, 100% {{ opacity: 0.35; }}
+        50% {{ opacity: 1; }}
+      }}
+      @keyframes sunPulse {{
+        0%, 100% {{ opacity: 0.55; }}
+        50% {{ opacity: 1; }}
+      }}
+      @keyframes flow {{
+        0% {{ stroke-dashoffset: 270; }}
+        100% {{ stroke-dashoffset: 0; }}
+      }}
+      @keyframes flowRev {{
+        0% {{ stroke-dashoffset: 0; }}
+        100% {{ stroke-dashoffset: 270; }}
+      }}
     </style>
   </defs>
 
@@ -538,7 +539,7 @@ def render_footer_dark() -> str:
   <line x1="60" y1="72" x2="840" y2="72" stroke="url(#goldHorizon)" stroke-width="1.2"/>
 
   <!-- Clean Caption -->
-  <text x="450" y="93" text-anchor="middle" class="foot">CRAFTED IN EGYPT  ·  BASSEL1000.GITHUB.IO</text>
+  <text x="450" y="93" text-anchor="middle" class="foot">{cap_esc}</text>
 
   <!-- Corner Brackets -->
   <g stroke="#d4a843" stroke-opacity="0.55" stroke-width="1.4" fill="none">
@@ -551,9 +552,10 @@ def render_footer_dark() -> str:
 """
 
 
-def render_footer_light() -> str:
+def render_footer_light(caption: str = "CRAFTED IN EGYPT  ·  BASSEL1000.GITHUB.IO") -> str:
     """Animated Neo-Pharaonic motion footer (Papyrus & Bronze light theme)."""
-    return """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 108" width="900" height="108" role="img" aria-label="Pharaonic Horizon Motion Footer — Crafted in Egypt · bassel1000.github.io">
+    cap_esc = escape(caption.upper())
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 108" width="900" height="108" role="img" aria-label="Pharaonic Horizon Motion Footer — {cap_esc}">
   <defs>
     <linearGradient id="horizonLight" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#fbf8f1"/>
@@ -573,28 +575,28 @@ def render_footer_light() -> str:
       <stop offset="100%" stop-color="#fbf8f1" stop-opacity="0"/>
     </radialGradient>
     <style>
-      .foot { font-family: ui-monospace, 'Cascadia Code', monospace; font-size: 10px; letter-spacing: 3.5px; fill: #8a5d0b; }
-      .pulse { animation: pulseGlow 3.2s ease-in-out infinite; }
-      .pulseDelay { animation: pulseGlow 3.2s ease-in-out 1.6s infinite; }
-      .sunBreath { animation: sunPulse 4.5s ease-in-out infinite; }
-      .trace { stroke-dasharray: 10 260; animation: flow 4.6s linear infinite; }
-      .traceRev { stroke-dasharray: 10 260; animation: flowRev 4.6s linear infinite; }
-      @keyframes pulseGlow {
-        0%, 100% { opacity: 0.4; }
-        50% { opacity: 1; }
-      }
-      @keyframes sunPulse {
-        0%, 100% { opacity: 0.55; }
-        50% { opacity: 1; }
-      }
-      @keyframes flow {
-        0% { stroke-dashoffset: 270; }
-        100% { stroke-dashoffset: 0; }
-      }
-      @keyframes flowRev {
-        0% { stroke-dashoffset: 0; }
-        100% { stroke-dashoffset: 270; }
-      }
+      .foot {{ font-family: ui-monospace, 'Cascadia Code', monospace; font-size: 10px; letter-spacing: 3.5px; fill: #8a5d0b; }}
+      .pulse {{ animation: pulseGlow 3.2s ease-in-out infinite; }}
+      .pulseDelay {{ animation: pulseGlow 3.2s ease-in-out 1.6s infinite; }}
+      .sunBreath {{ animation: sunPulse 4.5s ease-in-out infinite; }}
+      .trace {{ stroke-dasharray: 10 260; animation: flow 4.6s linear infinite; }}
+      .traceRev {{ stroke-dasharray: 10 260; animation: flowRev 4.6s linear infinite; }}
+      @keyframes pulseGlow {{
+        0%, 100% {{ opacity: 0.4; }}
+        50% {{ opacity: 1; }}
+      }}
+      @keyframes sunPulse {{
+        0%, 100% {{ opacity: 0.55; }}
+        50% {{ opacity: 1; }}
+      }}
+      @keyframes flow {{
+        0% {{ stroke-dashoffset: 270; }}
+        100% {{ stroke-dashoffset: 0; }}
+      }}
+      @keyframes flowRev {{
+        0% {{ stroke-dashoffset: 0; }}
+        100% {{ stroke-dashoffset: 270; }}
+      }}
     </style>
   </defs>
 
@@ -638,7 +640,7 @@ def render_footer_light() -> str:
   <line x1="60" y1="72" x2="840" y2="72" stroke="url(#bronzeHorizon)" stroke-width="1.2"/>
 
   <!-- Clean Caption -->
-  <text x="450" y="93" text-anchor="middle" class="foot">CRAFTED IN EGYPT  ·  BASSEL1000.GITHUB.IO</text>
+  <text x="450" y="93" text-anchor="middle" class="foot">{cap_esc}</text>
 
   <!-- Corner Brackets -->
   <g stroke="#b88214" stroke-opacity="0.55" stroke-width="1.4" fill="none">
@@ -669,12 +671,13 @@ def generate_assets(
     title: str,
     inscription: str = "",
     sections: list[tuple[str, str, str]] | None = None,
+    footer_caption: str = "CRAFTED IN EGYPT  ·  BASSEL1000.GITHUB.IO",
 ) -> None:
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "banner-dark.svg").write_text(render_banner_dark(title), encoding="utf-8")
     (out_dir / "banner-light.svg").write_text(render_banner_light(title), encoding="utf-8")
-    (out_dir / "footer-dark.svg").write_text(render_footer_dark(), encoding="utf-8")
-    (out_dir / "footer-light.svg").write_text(render_footer_light(), encoding="utf-8")
+    (out_dir / "footer-dark.svg").write_text(render_footer_dark(footer_caption), encoding="utf-8")
+    (out_dir / "footer-light.svg").write_text(render_footer_light(footer_caption), encoding="utf-8")
 
     if inscription:
         (out_dir / "plaque-dark.svg").write_text(render_plaque(inscription, dark=True), encoding="utf-8")
@@ -691,6 +694,7 @@ def main() -> None:
     parser.add_argument("--title", required=True, help="Repository display title (e.g. 'PHOENIX ROBOT')")
     parser.add_argument("--inscription", default="", help="Optional bordered inscription plaque text")
     parser.add_argument("--sections", nargs="*", default=[], help="Optional bordered section headers as slug:numeral:Title")
+    parser.add_argument("--footer-caption", default="CRAFTED IN EGYPT  ·  BASSEL1000.GITHUB.IO", help="Footer caption (use 'CRAFTED IN EGYPT' for team/forked repos)")
     parser.add_argument("--out-dir", default=".github/assets", help="Output directory for SVG files")
     args = parser.parse_args()
 
@@ -701,7 +705,7 @@ def main() -> None:
             parsed_sections.append((parts[0], parts[1], parts[2]))
 
     out = Path(args.out_dir)
-    generate_assets(out, args.title, args.inscription, parsed_sections)
+    generate_assets(out, args.title, args.inscription, parsed_sections, footer_caption=args.footer_caption)
     count = len(list(out.glob("*.svg")))
     print(f"Generated {count} Neo-Pharaonic theme SVGs in {out.resolve()}")
 
